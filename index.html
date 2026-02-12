@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Club Enrollment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Club Enrollment</h1>
+
+    <!-- Search Section -->
+    <div class="search-container">
+        <input type="text" id="search" placeholder="Search clubs..." autocomplete="off">
+        <div id="suggestions" class="suggestions-box"></div>
+    </div>
+
+    <h2>Enroll Now</h2>
+
+    <!-- Enrollment Form -->
+    <form id="enrollForm" class="container">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+
+        <select id="clubSelect" required>
+            <option value="">Select Club</option>
+            <option>Tech Club</option>
+            <option>Arts Club</option>
+            <option>Sports Club</option>
+        </select>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="message"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
